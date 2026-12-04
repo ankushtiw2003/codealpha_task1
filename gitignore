@@ -1,0 +1,9 @@
+
+venv/
+__pycache__/
+*.pyc
+.DS_Store
+
+# Local packet captures may contain sensitive information
+output/packets.csv
+5
